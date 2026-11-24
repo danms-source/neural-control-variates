@@ -7,7 +7,7 @@ These experiments compare four Monte Carlo estimators for arithmetic Asian, arit
 - **Neural control variate** learns a martingale adjustment directly from the payoffs.
 - **Classical + residual neural control variate** fits the classical coefficient first, then trains a neural martingale on the remaining variation.
 
-[Read the research draft (PDF)](Neural%20Control%20Variates%20Research%20Paper.pdf)
+### [Read the research draft (PDF)](Neural%20Control%20Variates%20Research%20Paper.pdf)
 
 ## Try the interactive pricer
 
